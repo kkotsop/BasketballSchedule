@@ -425,7 +425,7 @@
  "logo": "assets/logo.png",
  "source": "https://cbfweb.org/eCBF/pubgames.aspx",
  "updated": "2026-12-01T16:11:47Z",
- "checked": "2026-12-02T15:19:12Z",
+ "checked": "2026-12-03T17:27:43Z",
  "site": "https://kkotsop.github.io/BasketballSchedule/",
  "standings": {
   "U14": [
@@ -502,14 +502,24 @@
     "diff": 101
    },
    {
-    "team": "ΑΠΟΛΛΩΝ Λεμεσού",
-    "p": 3,
-    "w": 2,
+    "team": "Moufflons",
+    "p": 4,
+    "w": 3,
     "l": 1,
-    "pts": 5,
-    "pf": 145,
-    "pa": 136,
-    "diff": 9
+    "pts": 7,
+    "pf": 122,
+    "pa": 152,
+    "diff": -30
+   },
+   {
+    "team": "ΑΠΟΛΛΩΝ Λεμεσού",
+    "p": 4,
+    "w": 2,
+    "l": 2,
+    "pts": 6,
+    "pf": 171,
+    "pa": 166,
+    "diff": 5
    },
    {
     "team": "Ε. Ν. Παραλιμνίου",
@@ -520,16 +530,6 @@
     "pf": 166,
     "pa": 126,
     "diff": 40
-   },
-   {
-    "team": "Moufflons",
-    "p": 3,
-    "w": 2,
-    "l": 1,
-    "pts": 5,
-    "pf": 92,
-    "pa": 126,
-    "diff": -34
    },
    {
     "team": "Υδρα Ασφαλιστική Ε.Ν.Α.Δ.",
