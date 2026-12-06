@@ -425,7 +425,7 @@
  "logo": "assets/logo.png",
  "source": "https://cbfweb.org/eCBF/pubgames.aspx",
  "updated": "2026-12-05T12:04:41Z",
- "checked": "2026-12-06T11:58:39Z",
+ "checked": "2026-12-06T20:33:21Z",
  "site": "https://kkotsop.github.io/BasketballSchedule/",
  "standings": {
   "U14": [
@@ -532,14 +532,24 @@
     "diff": 5
    },
    {
-    "team": "Υδρα Ασφαλιστική Ε.Ν.Α.Δ.",
-    "p": 3,
+    "team": "Ε.Θ.Α. Έγκωμης",
+    "p": 4,
     "w": 1,
-    "l": 2,
-    "pts": 4,
-    "pf": 125,
-    "pa": 131,
-    "diff": -6
+    "l": 3,
+    "pts": 5,
+    "pf": 183,
+    "pa": 195,
+    "diff": -12
+   },
+   {
+    "team": "Υδρα Ασφαλιστική Ε.Ν.Α.Δ.",
+    "p": 4,
+    "w": 1,
+    "l": 3,
+    "pts": 5,
+    "pf": 159,
+    "pa": 187,
+    "diff": -28
    },
    {
     "team": "ΑΠΟΠ",
@@ -550,16 +560,6 @@
     "pf": 132,
     "pa": 243,
     "diff": -111
-   },
-   {
-    "team": "Ε.Θ.Α. Έγκωμης",
-    "p": 3,
-    "w": 0,
-    "l": 3,
-    "pts": 3,
-    "pf": 127,
-    "pa": 161,
-    "diff": -34
    }
   ]
  },
