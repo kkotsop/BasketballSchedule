@@ -190,8 +190,8 @@
    "home": "Moufflons",
    "away": "ΑΠΟΠ",
    "venue": "Λυκ. Αγ. Γεωργίου",
-   "hs": "0",
-   "as": "0",
+   "hs": "34",
+   "as": "23",
    "league": "U16",
    "stage": "final",
    "id": "6170cff3"
@@ -424,8 +424,8 @@
  },
  "logo": "assets/logo.png",
  "source": "https://cbfweb.org/eCBF/pubgames.aspx",
- "updated": "2026-12-05T12:04:41Z",
- "checked": "2026-12-09T05:51:06Z",
+ "updated": "2026-12-09T21:05:31Z",
+ "checked": "2026-12-09T21:05:31Z",
  "site": "https://kkotsop.github.io/BasketballSchedule/",
  "standings": {
   "U14": [
@@ -492,6 +492,16 @@
   ],
   "U16": [
    {
+    "team": "Moufflons",
+    "p": 5,
+    "w": 4,
+    "l": 1,
+    "pts": 9,
+    "pf": 156,
+    "pa": 175,
+    "diff": -19
+   },
+   {
     "team": "ΑΠΟΕΛ",
     "p": 4,
     "w": 4,
@@ -510,16 +520,6 @@
     "pf": 221,
     "pa": 146,
     "diff": 75
-   },
-   {
-    "team": "Moufflons",
-    "p": 4,
-    "w": 3,
-    "l": 1,
-    "pts": 7,
-    "pf": 122,
-    "pa": 152,
-    "diff": -30
    },
    {
     "team": "ΑΠΟΛΛΩΝ Λεμεσού",
@@ -553,13 +553,13 @@
    },
    {
     "team": "ΑΠΟΠ",
-    "p": 4,
+    "p": 5,
     "w": 0,
-    "l": 4,
-    "pts": 4,
-    "pf": 132,
-    "pa": 243,
-    "diff": -111
+    "l": 5,
+    "pts": 5,
+    "pf": 155,
+    "pa": 277,
+    "diff": -122
    }
   ]
  },
