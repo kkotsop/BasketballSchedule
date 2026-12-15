@@ -249,7 +249,7 @@
   },
   {
    "date": "2026-12-19",
-   "time": "",
+   "time": "11:00",
    "home": "ΑΠΟΠ",
    "away": "Α.Σ.Υ.Λ.",
    "venue": "Αίθ. Α' Λυκείου Ακης Κλεάνθους",
@@ -261,7 +261,7 @@
   },
   {
    "date": "2026-12-20",
-   "time": "",
+   "time": "12:00",
    "home": "ΑΠΟΠ",
    "away": "Ε.Θ.Α. Έγκωμης",
    "venue": "Αίθ. Α' Λυκείου Ακης Κλεάνθους",
@@ -424,8 +424,8 @@
  },
  "logo": "assets/logo.png",
  "source": "https://cbfweb.org/eCBF/pubgames.aspx",
- "updated": "2026-12-09T21:05:31Z",
- "checked": "2026-12-14T14:06:53Z",
+ "updated": "2026-12-15T12:15:14Z",
+ "checked": "2026-12-15T12:15:14Z",
  "site": "https://kkotsop.github.io/BasketballSchedule/",
  "standings": {
   "U14": [
