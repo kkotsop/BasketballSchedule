@@ -236,18 +236,6 @@
    ]
   },
   {
-   "date": "2026-12-12",
-   "time": "",
-   "home": "ΑΧΙΛΛΕΑΣ Αγρού",
-   "away": "ΑΠΟΠ",
-   "venue": "Γυμν. Αγρού",
-   "hs": "0",
-   "as": "0",
-   "league": "U14",
-   "stage": "final",
-   "id": "e8c2c20a"
-  },
-  {
    "date": "2026-12-19",
    "time": "11:00",
    "home": "ΑΠΟΠ",
@@ -270,6 +258,21 @@
    "league": "U16",
    "stage": "final",
    "id": "375b1f25"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "17:00",
+   "home": "ΑΧΙΛΛΕΑΣ Αγρού",
+   "away": "ΑΠΟΠ",
+   "venue": "Γυμν. Αγρού",
+   "hs": "0",
+   "as": "0",
+   "league": "U14",
+   "stage": "final",
+   "id": "eac33721",
+   "aliases": [
+    "e8c2c20a"
+   ]
   },
   {
    "date": "2027-01-09",
@@ -424,8 +427,8 @@
  },
  "logo": "assets/logo.png",
  "source": "https://cbfweb.org/eCBF/pubgames.aspx",
- "updated": "2026-12-15T12:15:14Z",
- "checked": "2026-12-16T06:06:33Z",
+ "updated": "2026-12-16T17:23:59Z",
+ "checked": "2026-12-16T17:23:59Z",
  "site": "https://kkotsop.github.io/BasketballSchedule/",
  "standings": {
   "U14": [
