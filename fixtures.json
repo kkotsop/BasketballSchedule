@@ -261,7 +261,7 @@
   },
   {
    "date": "2026-12-29",
-   "time": "17:00",
+   "time": "14:00",
    "home": "ΑΧΙΛΛΕΑΣ Αγρού",
    "away": "ΑΠΟΠ",
    "venue": "Γυμν. Αγρού",
@@ -427,8 +427,8 @@
  },
  "logo": "assets/logo.png",
  "source": "https://cbfweb.org/eCBF/pubgames.aspx",
- "updated": "2026-12-16T17:23:59Z",
- "checked": "2026-12-17T06:02:39Z",
+ "updated": "2026-12-17T13:10:43Z",
+ "checked": "2026-12-17T13:10:43Z",
  "site": "https://kkotsop.github.io/BasketballSchedule/",
  "standings": {
   "U14": [
